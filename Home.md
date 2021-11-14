@@ -10,7 +10,7 @@ wasd로 움직일 수 있고 방향키로 왼쪽, 오른쪽으로 원하는만�
 두번째 방은 생명을 유지하며 장애물을 피해야 합니다.  
 마지막 세번째 방은 정답을 맞추며 생명을 유지해야 탈출할 수 있습니다.  
 
-## [ReadMe](https://github.com/cholong2/Escape-and-Survive#%EF%B8%8F-computer-graphics-term-project---escape-rooom-)
+## [READMe](https://github.com/cholong2/Escape-and-Survive#%EF%B8%8F-computer-graphics-term-project---escape-rooom-)
 프로젝트 전체 소개입니다.
 
 ## Youtube link
